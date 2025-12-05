@@ -1,0 +1,5 @@
+{
+  "name": "Copy of WhatsOrder Connect",
+  "description": "A simple internal tool to manage e-commerce orders and automate WhatsApp notifications via the Cloud API.",
+  "requestFramePermissions": []
+}
